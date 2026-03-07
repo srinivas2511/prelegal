@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  height: 100%;
+  overflow: hidden;
+}
+
+/* Smooth scrolling for panels */
+.overflow-y-auto {
+  scroll-behavior: smooth;
+}
+
+/* Ensure html2canvas captures full content correctly */
+#nda-preview * {
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
